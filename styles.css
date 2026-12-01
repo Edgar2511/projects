@@ -1,11 +1,9 @@
-@import url("https://fonts.googleapis.com/css?family=Muli&display=swap");
-
 * {
   box-sizing: border-box;
 }
 
 body {
-  font-family: "Muli", sans-serif;
+  font-family: Muli, "Helvetica Neue", Arial, sans-serif;
   overflow: hidden;
   margin: 0;
   background: rgb(37, 55, 84);
@@ -28,6 +26,8 @@ body {
   cursor: pointer;
   color: #fff;
   flex: 1;
+  min-width: 0;
+  overflow: hidden;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -51,4 +51,21 @@ body {
 .slide.active h3 {
   opacity: 1;
   transition: opacity 0.3s ease-in 0.4s;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 0 8px;
+  }
+
+  .slide {
+    margin: 4px;
+    border-radius: 14px;
+  }
+
+  .slide h3 {
+    font-size: 16px;
+    left: 12px;
+    bottom: 14px;
+  }
 }
